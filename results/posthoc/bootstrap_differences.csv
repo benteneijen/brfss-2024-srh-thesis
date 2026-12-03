@@ -1,0 +1,3 @@
+comparison,metric,point_difference,ci_lower,ci_upper,bootstrap_resamples,bootstrap_seed
+LightGBM − Ordered Forest,macro_f1,0.007909037379199013,0.004444323161359125,0.011315386548043706,1000,42
+LightGBM − Ordered Forest,qwk,0.02330882331015971,0.019873304054354432,0.026712821852118263,1000,42

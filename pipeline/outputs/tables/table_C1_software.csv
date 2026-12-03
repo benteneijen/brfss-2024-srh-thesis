@@ -1,0 +1,11 @@
+Software or package,Version,Evidence status
+Python,3.13.5,Recorded SHAP execution environment
+NumPy,2.1.3,Verified project metadata
+pandas,2.3.2,Verified project metadata
+scikit-learn,1.6.1,Verified project metadata
+LightGBM,4.6.0,Verified project metadata
+SHAP,0.52.0,Verified project metadata
+R,4.4.3,Recorded ORF execution
+orf,0.1.4,Recorded ORF execution
+ranger,0.18.0,Recorded ORF execution
+statsmodels,Unverified,Required for historical Ordered Logistic Regression; executed version not recorded

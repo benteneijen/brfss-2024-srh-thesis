@@ -1,0 +1,26 @@
+{
+  "condition": "Balanced",
+  "selected_candidate_id": 25,
+  "selection_rule": "Highest mean Macro F1 at 6-decimal reporting precision; then higher QWK; then lower complexity",
+  "mean_macro_f1": 0.3557326906863762,
+  "mean_qwk": 0.502408353446133,
+  "parameters": {
+    "n_estimators": 500,
+    "learning_rate": 0.13203730435933117,
+    "num_leaves": 31,
+    "max_depth": 12,
+    "min_child_samples": 20,
+    "subsample": 0.8545171387695143,
+    "colsample_bytree": 0.7767895271702808,
+    "reg_alpha": 1.8720871400979266,
+    "reg_lambda": 0.8230390879100907
+  },
+  "fixed_parameters": {
+    "objective": "multiclass",
+    "num_class": 5,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1,
+    "subsample_freq": 1
+  }
+}

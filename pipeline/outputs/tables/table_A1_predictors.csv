@@ -1,0 +1,21 @@
+Predictor,BRFSS variable,Final type,CDC coding,Implemented representation
+Age group,_AGEG5YR,Ordinal,1–13; 14 invalid,Median + indicator; scaled for logistic models
+Sex,SEXVAR,Binary,1 Male; 2 Female,Recode 0/1; zero + indicator if missing
+Imputed race/ethnicity,_IMPRACE,Nominal,1–6 CDC categories,Full one-hot; reference dropped only for OLR
+Marital status,MARITAL,Nominal,1–6; 9 invalid,Explicit Missing/Unknown + one-hot
+Education,EDUCA,Ordinal,1–6; 9 invalid,Median + indicator; scaled for logistic models
+Household income,INCOME3,Ordinal,1–11; 77/99 invalid,Median + indicator; scaled for logistic models
+Employment status,EMPLOY1,Nominal,1–8; 9 invalid,Explicit Missing/Unknown + one-hot
+Current smoking,_RFSMOK3,Binary,1 No; 2 Yes; 9 invalid,Recode 0/1; zero + indicator if missing
+Heavy drinking,_RFDRHV9,Binary,1 No; 2 Yes; 9 invalid,Recode 0/1; zero + indicator if missing
+Exercise,EXERANY2,Binary,1 Yes; 2 No; 7/9 invalid,Recode 0/1; zero + indicator if missing
+BMI category,_BMI5CAT,Ordinal,1–4; blank invalid,Median + indicator; scaled for logistic models
+Diabetes status,DIABETE4,Nominal,1–4; 7/9 invalid,Explicit Missing/Unknown + one-hot
+Myocardial infarction,CVDINFR4,Binary,1 Yes; 2 No; 7/9 invalid,Recode 0/1; zero + indicator if missing
+Stroke,CVDSTRK3,Binary,1 Yes; 2 No; 7/9 invalid,Recode 0/1; zero + indicator if missing
+Cancer,CHCOCNC1,Binary,1 Yes; 2 No; 7/9 invalid,Recode 0/1; zero + indicator if missing
+Poor mental-health days,MENTHLTH,Count-like,1–30; 88 None; 77/99 invalid,88→0; median + indicator; scaled for logistic models
+Depressive disorder,ADDEPEV3,Binary,1 Yes; 2 No; 7/9 invalid,Recode 0/1; zero + indicator if missing
+Health insurance,_HLTHPL2,Binary,1 Insured; 2 Uninsured; 9 invalid,Recode 0/1; zero + indicator if missing
+Personal healthcare provider,PERSDOC3,Nominal,1 One; 2 >1; 3 None; 7/9 invalid,Explicit Missing/Unknown + one-hot
+Routine check-up,CHECKUP1,Nominal,1–4 or 8 Never; 7/9 invalid,Explicit Missing/Unknown + one-hot

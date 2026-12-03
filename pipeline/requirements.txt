@@ -1,0 +1,12 @@
+# Versions verified by saved execution metadata.
+numpy==2.1.3
+pandas==2.3.2
+scikit-learn==1.6.1
+lightgbm==4.6.0
+shap==0.52.0
+
+# Required, but exact historical versions were not recorded; do not infer pins.
+pyarrow
+lxml
+matplotlib
+statsmodels

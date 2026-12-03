@@ -1,0 +1,10 @@
+Hyperparameter,Search values or distribution
+n_estimators,"100, 200, 300, 500"
+learning_rate,Log-uniform 0.01–0.15
+num_leaves,"15, 31, 63, 127"
+max_depth,"-1, 5, 8, 12, 16"
+min_child_samples,"10, 20, 40, 80, 120"
+subsample,Uniform 0.7–1.0
+colsample_bytree,Uniform 0.7–1.0
+reg_alpha,Uniform 0–2
+reg_lambda,Uniform 0–5

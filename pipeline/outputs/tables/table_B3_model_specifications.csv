@@ -1,0 +1,5 @@
+Model,Implementation,Principal settings,Training structure
+Multinomial Logistic Regression,sklearn LogisticRegression,"L-BFGS, L2, C=1, max_iter=1000",Nominal five-class
+Random Forest,sklearn RandomForestClassifier,"100 trees, sqrt features, bootstrap, seed 42",Nominal five-class
+Ordered Logistic Regression,statsmodels OrderedModel,"Logit, proportional slopes, four thresholds, L-BFGS max 150",Ordinal
+Ordered Forest,R orf 0.1.4,"1,000 trees/threshold, mtry=8 final, leaf=5, bootstrap",Ordinal

@@ -1,0 +1,8 @@
+Model,Weighting,Macro F1,Balanced accuracy,QWK,Accuracy
+Majority-class baseline,—,0.102 ± 0.000,0.200 ± 0.000,0.000 ± 0.000,0.342 ± 0.000
+Multinomial Logistic Regression,Unweighted,0.332 ± 0.001,0.327 ± 0.001,0.464 ± 0.002,0.437 ± 0.002
+Multinomial Logistic Regression,Balanced,0.343 ± 0.002,0.422 ± 0.003,0.490 ± 0.002,0.346 ± 0.001
+Random Forest,Unweighted,0.335 ± 0.002,0.321 ± 0.001,0.418 ± 0.003,0.397 ± 0.001
+Random Forest,Balanced,0.336 ± 0.002,0.324 ± 0.002,0.423 ± 0.002,0.390 ± 0.001
+LightGBM,Unweighted,0.359 ± 0.001,0.345 ± 0.001,0.488 ± 0.002,0.443 ± 0.002
+LightGBM,Balanced,0.349 ± 0.002,0.428 ± 0.003,0.501 ± 0.002,0.353 ± 0.002
