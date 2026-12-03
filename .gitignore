@@ -1,0 +1,13 @@
+# Raw BRFSS data (not redistributed)
+data/*
+!data/README.md
+
+# Respondent-level derived records and predictions (never publish)
+pipeline/cache/*
+!pipeline/cache/.gitkeep
+
+# Python and system files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
